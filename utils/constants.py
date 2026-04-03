@@ -1,0 +1,4 @@
+ALL_STOCKS = [
+    "RELIANCE", "TCS", "INFY", "HDFCBANK",
+    "ICICIBANK", "SBIN", "LT"
+]
