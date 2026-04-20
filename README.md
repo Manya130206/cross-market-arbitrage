@@ -82,7 +82,7 @@ arb-trader/
 ### 1. Clone the repo
 
 ```bash
-git clone https://github.com/your-username/cross-market-arbitrage.git
+git clone https://github.com/Manya130206/cross-market-arbitrage.git
 cd cross-market-arbitrage
 ```
 
